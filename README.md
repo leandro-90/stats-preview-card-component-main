@@ -1,74 +1,94 @@
 # Stats Preview Card Component
 
-Um cartão de estatísticas de negócio com hierarquia visual clara, imagem de destaque e uma paleta escura com acentos roxos. Projeto de estudo de HTML e CSS baseado no desafio [Stats preview card component](https://www.frontendmentor.io/challenges/stats-preview-card-component-8JqbgoU62), do Frontend Mentor.
+Card de estatísticas com tema escuro e detalhes em roxo, desenvolvido como solução para o desafio [Stats preview card component](https://www.frontendmentor.io/challenges) do Frontend Mentor.
 
-<p align="center">
-  <img src="./preview.jpg" alt="Prévia do Stats Preview Card Component" width="720">
-</p>
+![Preview do projeto](./preview.jpg)
 
-## Visão geral
+## 📌 Sobre o projeto
 
-A interface reúne uma chamada principal, uma descrição e três indicadores em um único cartão:
+O componente apresenta um card com uma chamada principal, uma breve descrição, uma imagem em destaque e três indicadores de negócio:
 
 | Indicador | Valor |
-| --- | ---: |
-| Companies | 10k+ |
-| Templates | 314 |
-| Queries | 12m+ |
+| --------- | ----- |
+| Companies | 10k+  |
+| Templates | 314   |
+| Queries   | 12m+  |
 
-### Identidade visual
+O objetivo foi praticar a construção de um componente com hierarquia visual clara, seguindo um layout de referência (versões desktop e mobile), com HTML semântico e CSS organizado em arquivos separados.
 
-| Elemento | Cor |
-| --- | --- |
-| Plano de fundo | `#090b1a` |
-| Cartão | `#1c1a38` |
-| Destaque | `#aa5cdb` |
-| Texto principal | `#ffffff` |
+## 🛠️ Tecnologias
 
-O texto usa a família Inter, carregada pelo Google Fonts, com tamanho base de 15 px.
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 
-## Tecnologias
+- **HTML5** com `meta viewport` para responsividade
+- **CSS3** organizado por blocos (metodologia BEM)
+- **[Normalize.css](https://github.com/necolas/normalize.css) 8.0.1** para padronização entre navegadores
+- **[Inter](https://fonts.google.com/specimen/Inter)** (Google Fonts) como fonte principal
 
-- HTML5
-- CSS3
-- [Normalize.css](https://necolas.github.io/normalize.css/) 8.0.1
-- [Inter](https://fonts.google.com/specimen/Inter)
+## 🎨 Design
 
-## Executar localmente
+| Uso        | Cor       |
+| ---------- | --------- |
+| Fundo      | `#090b1a` |
+| Card       | `#1c1a38` |
+| Destaque   | `#aa5cdb` |
+| Texto      | `#ffffff` |
 
-O projeto é estático e não requer etapa de build:
+Os arquivos de referência visual (desktop e mobile) estão na pasta `design/`.
 
-1. Clone ou baixe este repositório.
-2. Abra `index.html` no navegador ou sirva a pasta com uma extensão como **Live Server**, no Visual Studio Code.
+## 📁 Estrutura do projeto
 
-O Normalize.css já está disponível em `vendor/`. A fonte Inter é obtida do Google Fonts e requer conexão com a internet.
-
-## Organização dos arquivos
-
-```text
-.
-├── design/                 # Referências visuais para desktop e mobile
+```
+├── design/                 # Referências visuais (desktop e mobile)
 ├── fonts/
-│   └── font.css            # Importação da família tipográfica
-├── images/                 # Imagens do cartão e favicon
+│   └── font.css            # Importação da fonte Inter
+├── images/                 # Imagens do projeto
 ├── page/
-│   └── page.css            # Entrada e composição dos estilos
+│   └── page.css            # Ponto de entrada dos estilos
 ├── styles/
 │   ├── blocks/
-│   │   └── card.css        # Estilos do componente
+│   │   └── card.css        # Estilos do componente card
 │   └── style.css           # Estilos complementares
 ├── vendor/
 │   └── node_modules/
-│       └── normalize.css/  # Normalização entre navegadores
-├── index.html              # Marcação da página
-├── package.json            # Dependência do Normalize.css
-├── package-lock.json       # Versões resolvidas das dependências
-└── preview.jpg             # Prévia do projeto
+│       └── normalize.css/  # Biblioteca de normalização
+├── index.html
+├── package.json
+└── preview.jpg
 ```
 
-## Créditos
+## 🚀 Como executar
 
-- Desafio e referências visuais: [Frontend Mentor](https://www.frontendmentor.io/)
-- Tipografia: [Inter, Google Fonts](https://fonts.google.com/specimen/Inter)
+Não há etapa de build. Para rodar localmente:
 
-Para publicar sua versão, substitua “Your Name Here” pelo seu nome ou perfil no rodapé de `index.html`.
+```bash
+# Clone o repositório
+git clone https://github.com/leandro-90/stats-preview-card-component-main.git
+
+# Acesse a pasta
+cd stats-preview-card-component-main
+```
+
+Depois, abra o `index.html` no navegador ou sirva a pasta com uma ferramenta como a extensão **Live Server** do VS Code.
+
+> A fonte Inter é carregada via Google Fonts, então é necessário ter conexão com a internet.
+
+## 📚 O que pratiquei
+
+- Estruturação de um componente a partir de um layout de referência
+- Organização de CSS em blocos (BEM) e arquivos separados
+- Uso de tipografia e paleta de cores consistentes
+
+## 🙏 Créditos
+
+- Desafio criado pelo [Frontend Mentor](https://www.frontendmentor.io)
+- Fonte [Inter](https://fonts.google.com/specimen/Inter) via Google Fonts
+
+## 👤 Autor
+
+**Leandro Ferreira**
+
+- GitHub: [@leandro-90](https://github.com/leandro-90)
+- LinkedIn: [Leandro Ferreira](https://www.linkedin.com/in/leandro-ferreira-65012844a/)
+- Discord: `leandro_f.98`
