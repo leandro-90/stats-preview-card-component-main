@@ -1,0 +1,16 @@
+@import url("../vendor/node_modules/normalize.css/normalize.css");
+@import url("../fonts/font.css");
+@import url("../styles/blocks/card.css");
+@import url("../styles/blocks/footer.css");
+
+body {
+  background-color: #090b1a;
+  display: flex;
+  flex-direction: column;
+  height: 97vh;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-family: "Inter";
+  font-size: 15px;
+}
