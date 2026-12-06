@@ -22,13 +22,29 @@
 .card__description {
   opacity: 40%;
   width: 80%;
+  margin-bottom: 9%;
+}
+
+.card__states-data {
+  display: flex;
+  justify-content: space-between;
+  width: 80%;
 }
 
 .card__state-data {
   display: inline-block;
 }
 
+.card__state-data::first-line {
+  font-size: 1.5em;
+}
+
 .card__image {
   background-color: white;
   width: 50%;
+}
+
+.card__description,
+.card__state-data_item {
+  opacity: 40%;
 }
