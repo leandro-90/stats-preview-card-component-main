@@ -12,51 +12,55 @@ O componente apresenta um card com uma chamada principal, uma breve descrição,
 | --------- | ----- |
 | Companies | 10k+  |
 | Templates | 314   |
-| Queries   | 12m+  |
+| Queries   | 12M+  |
 
-O objetivo foi praticar a construção de um componente com hierarquia visual clara, seguindo um layout de referência (versões desktop e mobile), com HTML semântico e CSS organizado em arquivos separados.
+O objetivo foi praticar a construção de um componente com hierarquia visual clara, seguindo um layout de referência, com HTML semântico e CSS organizado em arquivos separados por bloco.
 
 ## 🛠️ Tecnologias
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 
-- **HTML5** com `meta viewport` para responsividade
-- **CSS3** organizado por blocos (metodologia BEM)
+- **HTML5** semântico (`main`, `h1`, `footer`) com `meta viewport`
+- **CSS3** organizado por blocos (metodologia BEM), com Flexbox para o layout
 - **[Normalize.css](https://github.com/necolas/normalize.css) 8.0.1** para padronização entre navegadores
 - **[Inter](https://fonts.google.com/specimen/Inter)** (Google Fonts) como fonte principal
 
 ## 🎨 Design
 
-| Uso        | Cor       |
-| ---------- | --------- |
-| Fundo      | `#090b1a` |
-| Card       | `#1c1a38` |
-| Destaque   | `#aa5cdb` |
-| Texto      | `#ffffff` |
+| Uso             | Cor                  |
+| --------------- | -------------------- |
+| Fundo da página | `#090b1a`            |
+| Card            | `#1c1a38`            |
+| Destaque        | `#aa5cdb`            |
+| Texto           | `#ffffff`            |
+| Links (rodapé)  | `hsl(228, 45%, 44%)` |
 
 Os arquivos de referência visual (desktop e mobile) estão na pasta `design/`.
 
 ## 📁 Estrutura do projeto
 
 ```
-├── design/                 # Referências visuais (desktop e mobile)
+├── design/                  # Referências visuais (desktop e mobile)
 ├── fonts/
-│   └── font.css            # Importação da fonte Inter
-├── images/                 # Imagens do projeto
-├── page/
-│   └── page.css            # Ponto de entrada dos estilos
+│   └── font.css             # Importação das fontes (Google Fonts)
+├── images/                  # Favicon e imagens do card (desktop e mobile)
+├── imports/
+│   └── import.css           # Agrega normalize, fontes e blocos de estilo
 ├── styles/
-│   ├── blocks/
-│   │   └── card.css        # Estilos do componente card
-│   └── style.css           # Estilos complementares
+│   └── blocks/
+│       ├── page.css         # Estilos da página (fundo, fonte, centralização)
+│       ├── card.css         # Estilos do componente card
+│       └── footer.css       # Estilos do rodapé
 ├── vendor/
 │   └── node_modules/
-│       └── normalize.css/  # Biblioteca de normalização
+│       └── normalize.css/   # Biblioteca de normalização
 ├── index.html
 ├── package.json
 └── preview.jpg
 ```
+
+O `index.html` carrega `styles/blocks/page.css` e `imports/import.css`. Este último importa o Normalize, as fontes e os blocos `card.css` e `footer.css`.
 
 ## 🚀 Como executar
 
@@ -72,12 +76,18 @@ cd stats-preview-card-component-main
 
 Depois, abra o `index.html` no navegador ou sirva a pasta com uma ferramenta como a extensão **Live Server** do VS Code.
 
-> A fonte Inter é carregada via Google Fonts, então é necessário ter conexão com a internet.
+> As fontes são carregadas via Google Fonts, então é necessário ter conexão com a internet.
+
+## 🔧 Próximos passos
+
+- Implementar o layout mobile com `@media queries`, usando `design/mobile-design.jpg` e a imagem `images/image-header-mobile.jpg` (já disponível na pasta, mas ainda não utilizada)
+- Remover do `fonts/font.css` as famílias que não são usadas (Fredericka the Great, Ribeye e Ribeye Marrow)
 
 ## 📚 O que pratiquei
 
 - Estruturação de um componente a partir de um layout de referência
 - Organização de CSS em blocos (BEM) e arquivos separados
+- Layout com Flexbox
 - Uso de tipografia e paleta de cores consistentes
 
 ## 🙏 Créditos
