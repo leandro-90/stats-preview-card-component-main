@@ -51,12 +51,20 @@
 }
 
 @media screen and (max-width: 800px) {
+  * {
+    box-sizing: border-box;
+  }
+
   .card {
     flex-direction: column;
     height: max-content;
   }
 
   .card__text {
+    width: 100%;
+  }
+
+  .card__title {
     width: 100%;
   }
 
